@@ -1,3 +1,5 @@
+# Tags are generally verbs; they are things the university does.
+
 | Name                 | Slug                   | Notes     |
 |----------------------|------------------------|-----------|
 | General                 | general                   | Catch-all |
