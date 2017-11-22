@@ -1,3 +1,5 @@
+# Tags are generally verbs; they are things the university does.
+
 |         Name         |      slug       |                                           notes                                           |
 | -------------------- | --------------- | ----------------------------------------------------------------------------------------- |
 | Featured             | featured        | Promotes to mu-www                                                                        |
