@@ -1,4 +1,4 @@
-# Tags are generally verbs; they are things the university does.
+# Categories are generally nouns; they are parts of the university.
 
 | Name                 | Slug                   | Notes     |
 |----------------------|------------------------|-----------|
