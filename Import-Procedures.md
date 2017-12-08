@@ -1,3 +1,9 @@
-## References 
+## Summary
+### Tools
+* WP All Import
+* XML Export File
 
-No Trackbacks or Pingbacks [cf. #56](https://github.com/InteractiveDesignAndDevelopment/wp-news/issues/56)
+### Process
+
+## References 
+* No Trackbacks or Pingbacks [cf. #56](https://github.com/InteractiveDesignAndDevelopment/wp-news/issues/56)
