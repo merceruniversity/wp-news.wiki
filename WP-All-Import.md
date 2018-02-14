@@ -8,4 +8,4 @@
 - CS Posts XML Export File
 
 ## References 
-* No Trackbacks or Pingbacks [cf. #56](https://github.com/InteractiveDesignAndDevelopment/wp-news/issues/56)
+- No Trackbacks or Pingbacks [cf. #56](https://github.com/InteractiveDesignAndDevelopment/wp-news/issues/56)
