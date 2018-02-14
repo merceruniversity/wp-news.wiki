@@ -13,6 +13,12 @@ Click and drag the tags in the hierarchy on the right into the fields on the lef
 
 - Download images hosted elsewhere = `{images[1]}`
 
+## Custom Fields _(click to disclose)_
+
+- Custom Field no. 1
+    - Name = `mcms_guid`
+    - Value = `{unique_identifier[1]}`
+
 ## Taxonomies, Categories, Tags _(click to disclose)_
 
 - **Categories** = _Checked_
