@@ -9,18 +9,18 @@ Click and drag the tags in the hierarchy on the right into the fields on the lef
     - **Keep line breaks from file** = _Unchecked_
     - **Decode HTML entities with html_entity_decode** = _Checked_
 
-## Images
+## Images _(click to disclose)_
 
 - Download images hosted elsewhere = `{images[1]}`
 
-## Taxonomies, Categories, Tags
+## Taxonomies, Categories, Tags _(click to disclose)_
 
 - **Categories** = _Checked_
     - Each Post has just one Category = `{categories[1]}`
 - **Tags** = _Checked_
     - Each Post has just one Tag = `{tags[1]}`
 
-## Other Post Options
+## Other Post Options _(click to disclose)_
 
 - Post Dates
     - **As specified** = `{post_date[1]}`
