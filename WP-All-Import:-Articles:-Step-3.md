@@ -5,7 +5,7 @@ Click and drag the tags in the hierarchy on the right into the fields on the lef
 - **Title** = `{title[1]}`
 - **Content** = `{content[1]}`
 - **Excerpt** = `{excerpt[1]}`
-- Advanced Options *click to disclose*
+- Advanced Options _(click to disclose)_
     - **Keep line breaks from file** = _Unchecked_
     - **Decode HTML entities with html_entity_decode** = _Checked_
 
