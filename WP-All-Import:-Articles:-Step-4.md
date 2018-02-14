@@ -1,6 +1,6 @@
 ## WP All Import will merge data into existing Posts
 
-- **Post ID** = `{unique_identifier[1]}`
+- **Post ID** = `{mcms_guid[1]}`
 
 ## Advanced Options _(click to disclose)_
 
