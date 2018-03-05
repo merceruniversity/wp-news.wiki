@@ -6,4 +6,4 @@
 ## Advanced Options _(click to disclose)_
 
 - Iterative, Piece-by-Piece Processing
-    - In each iteration, process X records = 2
+    - In each iteration, process X records = 1
