@@ -15,9 +15,13 @@ Click and drag the tags in the hierarchy on the right into the fields on the lef
 
 ## Custom Fields _(click to disclose)_
 
-- Custom Field no. 1
+- Custom Field no. 1 (MCMS)
     - Name = `mcms_guid`
     - Value = `{unique_identifier[1]}`
+
+- Custom Field no. 1 (CommonSpot)
+    - Name = `cs_page_id`
+    - Value = `{cs_page_id[1]}`
 
 ## Taxonomies, Categories, Tags _(click to disclose)_
 
