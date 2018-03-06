@@ -22,9 +22,9 @@ Click and drag the tags in the hierarchy on the right into the fields on the lef
 ## Taxonomies, Categories, Tags _(click to disclose)_
 
 - **Categories** = _Checked_
-    - Each Post has just one Category = `{categories[1]}`
+    - Each Post has multiple Categories = `{categories[1]}`
 - **Tags** = _Checked_
-    - Each Post has just one Tag = `{tags[1]}`
+    - Each Post has multiple Tags = `{tags[1]}`
 
 ## Other Post Options _(click to disclose)_
 
